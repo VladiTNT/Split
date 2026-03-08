@@ -1,0 +1,25 @@
+------------------------SPLIT_CLI------------------------
+help -> shows this help message
+
+PROJECT:
+save -> makes a backup of your project
+    > you can also make a ".gitignore" file
+remove <name> -> removes that backup
+clear -> clears the backups folder
+reset -> resets the project to the latest backup
+
+FILE:
+new <name> -> makes a new file
+copy <src> <dst> -> copies <src> to <dst>
+    > file paths must be exact
+    EX: copy backups/v1/main.go ./main.go
+del <name...> -> deletes files
+read <name> -> reads file
+write <name> "..." -> writes to file on new line
+
+FOLDER:
+showdir <name> -> show folder contents
+    > flags: [
+        -all -> shows all subfolder contents
+    ]
+
